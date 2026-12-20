@@ -5,14 +5,12 @@
     "name": "恋狱～月狂病～",
     "description": "《恋狱～月狂病～》是日本游戏公司 Innocent Grey 于 2005 年推出的悬疑猎奇向视觉小说，也是该社的处女作，与后续的《壳之少女》系列共享世界观。\n\n故事背景\n\n舞台设定在 战后第 6 年的东京上野。前刑警、现私家侦探高城秋五，受前上司委托调查一起良家女子失踪案。他在委托人家中遇见了与失联前女友上月由良长相一模一样的少女——由良的双胞胎妹妹上月和菜。然而由良的父亲却坚称女儿早已死亡。与此同时，当地正频发“上野连环猎奇杀人案”，两起事件逐渐交织。\n\n核心特色\n\n· 昭和悬疑与猎奇美学：以战后颓废的雪景都市为幕布，将血腥凶案与清冷氛围结合，刻画偏执爱恋与人性扭曲。\n· 标志性制作阵容：原画杉菜水姬（清冷哀伤的和风画风）、剧本饭田和彦、配乐MANYO，共同奠定了 IG 社的独特风格。\n移植作者：梅花鹭\nQ群：1137605625",
     "preview": [
-      "media/恋狱-快应用图标-logo-512.png",
       "media/IMG_20261219_213252.jpg",
       "media/07-立绘鉴赏.png",
-      "media/title_logo02.webp",
       "media/恋狱-免责声明-1730x1000 (1).webp"
     ],
     "icon": "media/恋狱-快应用图标-chibi-512.webp",
-    "cover": "media/恋狱-3比2封面-1800x1200 (2).webp",
+    "cover": "media/恋狱-3比2封面-1800x1200-调整版.webp",
     "author": [
       {
         "name": "best",
@@ -29,24 +27,24 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "0.2.7",
-      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
-      "versionCode": 18
+      "version": "0.2.9",
+      "file_name": "downloads/恋狱-手环版-0.2.9-通用版.rpk",
+      "versionCode": 20
     },
     "xmb10p": {
-      "version": "0.2.7",
-      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
-      "versionCode": 18
+      "version": "0.2.9",
+      "file_name": "downloads/恋狱-手环版-0.2.9-通用版.rpk",
+      "versionCode": 20
     },
     "xmrw5": {
-      "version": "0.2.7",
-      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
-      "versionCode": 18
+      "version": "0.2.9",
+      "file_name": "downloads/恋狱-手环版-0.2.9-通用版.rpk",
+      "versionCode": 20
     },
     "xmrw6": {
-      "version": "0.2.7",
-      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
-      "versionCode": 18
+      "version": "0.2.9",
+      "file_name": "downloads/恋狱-手环版-0.2.9-通用版.rpk",
+      "versionCode": 20
     }
   },
   "ext": {
