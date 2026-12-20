@@ -29,14 +29,24 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "0.2.5",
-      "file_name": "downloads/恋狱-手环版-0.2.5.rpk",
-      "versionCode": 16
+      "version": "0.2.7",
+      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
+      "versionCode": 18
     },
     "xmb10p": {
-      "version": "0.2.5",
-      "file_name": "downloads/恋狱-手环版-0.2.5.rpk",
-      "versionCode": 16
+      "version": "0.2.7",
+      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
+      "versionCode": 18
+    },
+    "xmrw5": {
+      "version": "0.2.7",
+      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
+      "versionCode": 18
+    },
+    "xmrw6": {
+      "version": "0.2.7",
+      "file_name": "downloads/恋狱-手环版-0.2.7-通用版.rpk",
+      "versionCode": 18
     }
   },
   "ext": {
